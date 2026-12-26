@@ -1,3 +1,4 @@
+<img scr="banner.png" alt="Data Analytics banner" width="100%">
 <h1 align="center">Hi 👋, I'm Vishal Bhati</h1>
 <h3 align="center">Aspiring Data Analyst from India</h3>
 <img align="right"alt="coding"width="400"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiJveIGlGq8d5DnxBKjw_RVOh6qkZfhry62gcA_gZ0RQ&s=10">
